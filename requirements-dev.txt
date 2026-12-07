@@ -4,7 +4,7 @@ pandas==2.2.3; python_version < "3.11"
 pandas==3.1.1; python_version >= "3.11"
 # Python 3.10 quality matrix: keep the last compatible Streamlit line.
 # Python 3.11+ dashboard is independently exercised in the Streamlit smoke job.
-streamlit==1.65.0
+streamlit==1.68.0
 httpx==0.29.0
 pytest==9.2.0
 pytest-cov==7.1.0
