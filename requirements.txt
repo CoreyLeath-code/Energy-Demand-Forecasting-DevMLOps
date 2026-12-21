@@ -21,5 +21,5 @@ seaborn==0.13.2
 streamlit==1.67.0
 
 # MLOps and experiment tracking
-mlflow==3.18.1
+mlflow==3.18.2
 tqdm==4.70.0
